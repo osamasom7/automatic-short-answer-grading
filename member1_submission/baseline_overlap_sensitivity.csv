@@ -1,0 +1,7 @@
+model,subset,n_test,excluded,accuracy,macro_f1,support_correct,support_partially_correct_incomplete,support_contradictory,support_irrelevant,support_non_domain,delta_accuracy_vs_full,delta_macro_f1_vs_full
+required_cosine_only,official_full_test,1489,0,0.47414372061786436,0.3334748356646401,635,329,401,50,74,0.0,0.0
+optional_enhanced_lexical,official_full_test,1489,0,0.529214237743452,0.4185347282916724,635,329,401,50,74,0.0,0.0
+required_cosine_only,exclude_fit_group_overlap,1450,39,0.4703448275862069,0.3324524148565245,617,319,395,48,71,-0.00379889303165748,-0.0010224208081155983
+optional_enhanced_lexical,exclude_fit_group_overlap,1450,39,0.523448275862069,0.41387665575295857,617,319,395,48,71,-0.005765961881383008,-0.004658072538713809
+required_cosine_only,exclude_original_train_group_overlap,1446,43,0.46887966804979253,0.3320792086296597,613,319,395,48,71,-0.005264052568071831,-0.0013956270349804178
+optional_enhanced_lexical,exclude_original_train_group_overlap,1446,43,0.5228215767634855,0.41379324536158135,613,319,395,48,71,-0.006392660979966491,-0.004741482930091023
