@@ -1,0 +1,46 @@
+{
+  "tfidf": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "fitted_on": "unique texts of train.csv only",
+    "vocabulary_size": 5437
+  },
+  "selected_configuration": {
+    "feature_set": "sim_plus_lexical",
+    "feature_columns": [
+      "cos_ref",
+      "cos_question",
+      "student_len",
+      "len_ratio"
+    ],
+    "model": "decision_tree",
+    "params": {
+      "max_depth": 5,
+      "min_samples_leaf": 50,
+      "class_weight": null
+    }
+  },
+  "selection_criterion": "highest validation macro-F1",
+  "validation": {
+    "accuracy": 0.5421455938697318,
+    "macro_f1": 0.4565352572595523
+  },
+  "test": {
+    "accuracy": 0.529214237743452,
+    "macro_f1": 0.4185347282916724
+  },
+  "label_mapping": {
+    "correct": 0,
+    "partially_correct_incomplete": 1,
+    "contradictory": 2,
+    "irrelevant": 3,
+    "non_domain": 4
+  },
+  "random_seed": 42
+}

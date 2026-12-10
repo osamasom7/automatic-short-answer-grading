@@ -1,0 +1,23 @@
+{
+  "labels_in_order": [
+    "correct",
+    "partially_correct_incomplete",
+    "contradictory",
+    "irrelevant",
+    "non_domain"
+  ],
+  "label2id": {
+    "correct": 0,
+    "partially_correct_incomplete": 1,
+    "contradictory": 2,
+    "irrelevant": 3,
+    "non_domain": 4
+  },
+  "id2label": {
+    "0": "correct",
+    "1": "partially_correct_incomplete",
+    "2": "contradictory",
+    "3": "irrelevant",
+    "4": "non_domain"
+  }
+}

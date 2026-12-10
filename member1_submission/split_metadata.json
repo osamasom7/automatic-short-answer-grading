@@ -1,0 +1,79 @@
+{
+  "created_utc": "2026-12-10T17:33:35+00:00",
+  "dataset": "Atomi/semeval_2013_task_7_beetle_5way",
+  "dataset_revision": "25bc99a506c01bdf59c059dfec74d554c5a43690",
+  "dataset_licence_note": "CC-BY-SA (as stated in the project brief); attribution required",
+  "random_seed": 42,
+  "split_method": "StratifiedGroupKFold(n_splits=10, shuffle=True, random_state=42); fold 0 = validation",
+  "group_key": "normalised (question, student_answer); lower-cased, whitespace collapsed",
+  "stratify_on": "label_5way",
+  "row_counts": {
+    "train": 9626,
+    "validation": 1044,
+    "test": 1489,
+    "original_train_pool": 10670
+  },
+  "group_counts": {
+    "train": 3498,
+    "validation": 387,
+    "test": 1254
+  },
+  "label_counts": {
+    "train": {
+      "correct": 3789,
+      "partially_correct_incomplete": 2198,
+      "contradictory": 2755,
+      "irrelevant": 328,
+      "non_domain": 556
+    },
+    "validation": {
+      "correct": 433,
+      "partially_correct_incomplete": 232,
+      "contradictory": 303,
+      "irrelevant": 18,
+      "non_domain": 58
+    },
+    "test": {
+      "correct": 635,
+      "partially_correct_incomplete": 329,
+      "contradictory": 401,
+      "irrelevant": 50,
+      "non_domain": 74
+    }
+  },
+  "train_validation_group_overlap": 0,
+  "original_train_test_shared_question_answer_pairs": 31,
+  "test_rows_with_student_answer_seen_in_original_train": 43,
+  "data_quality": {
+    "train": {
+      "rows": 10670,
+      "missing": 0,
+      "empty_texts": 0,
+      "duplicate_rows_on_core_fields": 52,
+      "unique_question_answer_pairs": 3885,
+      "pairs_with_conflicting_labels": 11
+    },
+    "test": {
+      "rows": 1489,
+      "missing": 0,
+      "empty_texts": 0,
+      "duplicate_rows_on_core_fields": 2,
+      "unique_question_answer_pairs": 1254,
+      "pairs_with_conflicting_labels": 1
+    }
+  },
+  "test_set_modified": false,
+  "row_id_format": "<original_split>_<5-digit original row position>",
+  "library_versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1"
+  },
+  "csv_sha256": {
+    "train.csv": "29d2f6d67f9ea7e3732b6a901fd9e718135a4240eefdb5b91a62e281ead85775",
+    "validation.csv": "d6659468f649727c9be7132383848d34fb6ed6269601eb39a8ecf92a26d660fe",
+    "test.csv": "5e146710e9d5e4c25cf245714b1e9b3009c6dba41c6e7598d54f0471fb313baf"
+  },
+  "matches_previous_final_csv_sha256": true
+}

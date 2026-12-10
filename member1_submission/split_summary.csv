@@ -1,0 +1,6 @@
+label,train,validation,test
+correct,3789,433,635
+partially_correct_incomplete,2198,232,329
+contradictory,2755,303,401
+irrelevant,328,18,50
+non_domain,556,58,74
